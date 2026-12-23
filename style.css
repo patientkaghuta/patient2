@@ -17,7 +17,7 @@ article { background: #fff; padding: 1.3rem; border-radius: 10px; border-top: 5p
 .etapes { padding-left: 1.4rem; }
 .etapes li { margin-bottom: .6rem; }
 .tableau { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; background: #fff; }
+table { width: 100%; border-collapse: collapse; background: #000; }
 th, td { text-align: left; padding: .8rem; border: 1px solid #d8dbe8; }
 th { background: #1e2a5a; color: #fff; }
 footer { text-align: center; padding: 1.2rem; background: #1e2a5a; color: #fff; }
